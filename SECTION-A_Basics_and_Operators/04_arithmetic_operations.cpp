@@ -1,5 +1,4 @@
 #include <iostream>
-
 using namespace std;
 
 int main() {
@@ -13,8 +12,11 @@ int main() {
      cout << "Enter b : ";
      cin >> b;
 
-     cout << "sum is : " << a+b << endl;
-     cout << "difference is : " << a-b << endl; 
+     cout << "Sum is : " << a+b << endl;
+     cout << "Difference is : " << a-b << endl; 
+     cout << "Product is : " << a*b << endl;
+     cout << "Quotient is : " << a/b << endl;
+     cout << "Remainder is : " << a%b << endl;
       
      system("pause");
      system("cls");
